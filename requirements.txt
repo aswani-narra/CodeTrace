@@ -1,0 +1,18 @@
+altgraph>=0.17.0
+bottle>=0.13.0
+macholib>=1.16.0
+packaging>=24.0
+proxy_tools>=0.1.0
+pyinstaller>=6.0.0
+pyinstaller-hooks-contrib>=2025.0
+pyobjc-core>=11.0; sys_platform == 'darwin'
+pyobjc-framework-Cocoa>=11.0; sys_platform == 'darwin'
+pyobjc-framework-Quartz>=11.0; sys_platform == 'darwin'
+pyobjc-framework-Security>=11.0; sys_platform == 'darwin'
+pyobjc-framework-WebKit>=11.0; sys_platform == 'darwin'
+pywebview>=5.0
+setuptools>=75.0.0
+typing_extensions>=4.12.0
+flask
+python-dotenv
+groq
